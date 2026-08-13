@@ -1,0 +1,3208 @@
+{
+ "model": "llama3.1-8b-it",
+ "layer": "19-resid-post-aa",
+ "concepts": {
+  "joy": {
+   "ranked": [
+    {
+     "index": "20559",
+     "cos": 0.9999993928560855,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "128916",
+     "cos": 0.9999992736095816,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "122999",
+     "cos": 0.9999992437886299,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "110213",
+     "cos": 0.9999992437886299,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "127312",
+     "cos": 0.9999992437886299,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "12543",
+     "cos": 0.9999992139676773,
+     "description": "happiness",
+     "query": "happiness"
+    },
+    {
+     "index": "9254",
+     "cos": 0.8232477581688945,
+     "description": "joyful",
+     "query": "joyful celebration"
+    },
+    {
+     "index": "76837",
+     "cos": 0.816938071651259,
+     "description": "celebration",
+     "query": "joyful celebration"
+    }
+   ],
+   "raw": {
+    "joy": [],
+    "happiness": [
+     {
+      "index": "20559",
+      "cos": 0.9999993928560855,
+      "description": "happiness"
+     },
+     {
+      "index": "128916",
+      "cos": 0.9999992736095816,
+      "description": "happiness"
+     },
+     {
+      "index": "122999",
+      "cos": 0.9999992437886299,
+      "description": "happiness"
+     },
+     {
+      "index": "110213",
+      "cos": 0.9999992437886299,
+      "description": "happiness"
+     },
+     {
+      "index": "127312",
+      "cos": 0.9999992437886299,
+      "description": "happiness"
+     },
+     {
+      "index": "12543",
+      "cos": 0.9999992139676773,
+      "description": "happiness"
+     },
+     {
+      "index": "2165",
+      "cos": 0.8029044665995204,
+      "description": "happiness and smiles"
+     },
+     {
+      "index": "78960",
+      "cos": 0.7277193191753875,
+      "description": "happy"
+     },
+     {
+      "index": "19778",
+      "cos": 0.7277193191753875,
+      "description": "happy"
+     },
+     {
+      "index": "128945",
+      "cos": 0.7277041314948495,
+      "description": "happy"
+     }
+    ],
+    "delight": [
+     {
+      "index": "22369",
+      "cos": 0.8146118447328903,
+      "description": "ight/delight"
+     },
+     {
+      "index": "72796",
+      "cos": 0.7938265683341402,
+      "description": "pleasure"
+     },
+     {
+      "index": "119164",
+      "cos": 0.7938264964565698,
+      "description": "delighted"
+     },
+     {
+      "index": "36856",
+      "cos": 0.6940316097335917,
+      "description": "pleasure or satisfaction"
+     },
+     {
+      "index": "73301",
+      "cos": 0.6528949763412765,
+      "description": "pleasure/privilege"
+     },
+     {
+      "index": "49590",
+      "cos": 0.6352357754106989,
+      "description": "pleased"
+     },
+     {
+      "index": "128916",
+      "cos": 0.6343375506823306,
+      "description": "happiness"
+     },
+     {
+      "index": "20559",
+      "cos": 0.6343273596534911,
+      "description": "happiness"
+     },
+     {
+      "index": "12543",
+      "cos": 0.6343243580325163,
+      "description": "happiness"
+     },
+     {
+      "index": "122999",
+      "cos": 0.6342516312009557,
+      "description": "happiness"
+     }
+    ],
+    "joyful celebration": [
+     {
+      "index": "9254",
+      "cos": 0.8232477581688945,
+      "description": "joyful"
+     },
+     {
+      "index": "76837",
+      "cos": 0.816938071651259,
+      "description": "celebration"
+     },
+     {
+      "index": "54075",
+      "cos": 0.8168049929629682,
+      "description": "celebration"
+     },
+     {
+      "index": "127586",
+      "cos": 0.6805084798083437,
+      "description": "celebrate"
+     },
+     {
+      "index": "129411",
+      "cos": 0.6805084798083437,
+      "description": "celebrate"
+     },
+     {
+      "index": "130477",
+      "cos": 0.6452317638442256,
+      "description": "Rejoicing and hope"
+     },
+     {
+      "index": "19879",
+      "cos": 0.6304441899795243,
+      "description": "celebrations and events"
+     },
+     {
+      "index": "51169",
+      "cos": 0.6148812472471972,
+      "description": "joy"
+     },
+     {
+      "index": "113597",
+      "cos": 0.6103872218135241,
+      "description": "gifts and celebrations"
+     },
+     {
+      "index": "3159",
+      "cos": 0.5744064313398572,
+      "description": "brings you joy"
+     }
+    ]
+   }
+  },
+  "excitement": {
+   "ranked": [
+    {
+     "index": "66205",
+     "cos": 0.9999995232177538,
+     "description": "excitement",
+     "query": "excitement"
+    },
+    {
+     "index": "129718",
+     "cos": 0.999999225191963,
+     "description": "excitement",
+     "query": "excitement"
+    },
+    {
+     "index": "80711",
+     "cos": 0.9272347500863696,
+     "description": "Excitement",
+     "query": "excitement"
+    },
+    {
+     "index": "106313",
+     "cos": 0.757908136126914,
+     "description": "eager",
+     "query": "eager anticipation"
+    },
+    {
+     "index": "117732",
+     "cos": 0.745286368618348,
+     "description": "excited",
+     "query": "excitement"
+    },
+    {
+     "index": "3009",
+     "cos": 0.745286368618348,
+     "description": "excited",
+     "query": "excitement"
+    },
+    {
+     "index": "10969",
+     "cos": 0.7251163964476289,
+     "description": "anticipation",
+     "query": "eager anticipation"
+    },
+    {
+     "index": "108569",
+     "cos": 0.7250781206745595,
+     "description": "anticipation",
+     "query": "eager anticipation"
+    }
+   ],
+   "raw": {
+    "excitement": [
+     {
+      "index": "66205",
+      "cos": 0.9999995232177538,
+      "description": "excitement"
+     },
+     {
+      "index": "129718",
+      "cos": 0.999999225191963,
+      "description": "excitement"
+     },
+     {
+      "index": "80711",
+      "cos": 0.9272347500863696,
+      "description": "Excitement"
+     },
+     {
+      "index": "117732",
+      "cos": 0.745286368618348,
+      "description": "excited"
+     },
+     {
+      "index": "3009",
+      "cos": 0.745286368618348,
+      "description": "excited"
+     },
+     {
+      "index": "62938",
+      "cos": 0.702610569063046,
+      "description": "words of excitement"
+     },
+     {
+      "index": "19841",
+      "cos": 0.6903956963952118,
+      "description": "excit"
+     },
+     {
+      "index": "5903",
+      "cos": 0.688174881033449,
+      "description": "anticipation, suspense"
+     },
+     {
+      "index": "58219",
+      "cos": 0.666238601347423,
+      "description": "enthusiasm"
+     },
+     {
+      "index": "9393",
+      "cos": 0.6610506554834609,
+      "description": "Expressing excitement"
+     }
+    ],
+    "thrill": [
+     {
+      "index": "117932",
+      "cos": 0.7167787329254259,
+      "description": "thriller"
+     },
+     {
+      "index": "66205",
+      "cos": 0.6689965105060773,
+      "description": "excitement"
+     },
+     {
+      "index": "129718",
+      "cos": 0.6688905451549683,
+      "description": "excitement"
+     },
+     {
+      "index": "5903",
+      "cos": 0.6120020478016989,
+      "description": "anticipation, suspense"
+     },
+     {
+      "index": "80711",
+      "cos": 0.6021781085616291,
+      "description": "Excitement"
+     },
+     {
+      "index": "25434",
+      "cos": 0.5892780286516878,
+      "description": "amusement"
+     },
+     {
+      "index": "72796",
+      "cos": 0.5831691921281512,
+      "description": "pleasure"
+     },
+     {
+      "index": "62482",
+      "cos": 0.5706519941409499,
+      "description": "adrenaline and thrill-seeking"
+     },
+     {
+      "index": "36856",
+      "cos": 0.5527887171337325,
+      "description": "pleasure or satisfaction"
+     },
+     {
+      "index": "3009",
+      "cos": 0.5504572247288078,
+      "description": "excited"
+     }
+    ],
+    "exhilaration": [
+     {
+      "index": "129718",
+      "cos": 0.7725061980369532,
+      "description": "excitement"
+     },
+     {
+      "index": "66205",
+      "cos": 0.7725033248365966,
+      "description": "excitement"
+     },
+     {
+      "index": "80711",
+      "cos": 0.7089505972063264,
+      "description": "Excitement"
+     },
+     {
+      "index": "117732",
+      "cos": 0.6050675312311176,
+      "description": "excited"
+     },
+     {
+      "index": "3009",
+      "cos": 0.6050675312311176,
+      "description": "excited"
+     },
+     {
+      "index": "58219",
+      "cos": 0.5980545511851888,
+      "description": "enthusiasm"
+     },
+     {
+      "index": "25434",
+      "cos": 0.5962081103438894,
+      "description": "amusement"
+     },
+     {
+      "index": "62938",
+      "cos": 0.5797786813404139,
+      "description": "words of excitement"
+     },
+     {
+      "index": "5903",
+      "cos": 0.5646805828891486,
+      "description": "anticipation, suspense"
+     },
+     {
+      "index": "96096",
+      "cos": 0.5644115357089055,
+      "description": "arousal"
+     }
+    ],
+    "eager anticipation": [
+     {
+      "index": "106313",
+      "cos": 0.757908136126914,
+      "description": "eager"
+     },
+     {
+      "index": "10969",
+      "cos": 0.7251163964476289,
+      "description": "anticipation"
+     },
+     {
+      "index": "108569",
+      "cos": 0.7250781206745595,
+      "description": "anticipation"
+     },
+     {
+      "index": "120563",
+      "cos": 0.6987556152550933,
+      "description": "anticipation and suspense"
+     },
+     {
+      "index": "69218",
+      "cos": 0.6986915242058765,
+      "description": "Anticipation"
+     },
+     {
+      "index": "5903",
+      "cos": 0.6885229277665147,
+      "description": "anticipation, suspense"
+     },
+     {
+      "index": "61215",
+      "cos": 0.6644107422791325,
+      "description": "positive sentiment, anticipation"
+     },
+     {
+      "index": "3009",
+      "cos": 0.6597118453265732,
+      "description": "excited"
+     },
+     {
+      "index": "117732",
+      "cos": 0.6597118453265732,
+      "description": "excited"
+     },
+     {
+      "index": "85762",
+      "cos": 0.6535371649641174,
+      "description": "desire or expectation"
+     }
+    ]
+   }
+  },
+  "awe": {
+   "ranked": [
+    {
+     "index": "98727",
+     "cos": 0.9999989906954635,
+     "description": "awe",
+     "query": "awe"
+    },
+    {
+     "index": "95177",
+     "cos": 0.814176742527784,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "75882",
+     "cos": 0.8141630235971813,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "59766",
+     "cos": 0.8141081547075851,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "14462",
+     "cos": 0.8141081547075851,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "19635",
+     "cos": 0.8141081547075851,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "128777",
+     "cos": 0.8141081547075851,
+     "description": "aw",
+     "query": "awe"
+    },
+    {
+     "index": "11095",
+     "cos": 0.8140926477920853,
+     "description": "aw",
+     "query": "awe"
+    }
+   ],
+   "raw": {
+    "awe": [
+     {
+      "index": "98727",
+      "cos": 0.9999989906954635,
+      "description": "awe"
+     },
+     {
+      "index": "95177",
+      "cos": 0.814176742527784,
+      "description": "aw"
+     },
+     {
+      "index": "75882",
+      "cos": 0.8141630235971813,
+      "description": "aw"
+     },
+     {
+      "index": "59766",
+      "cos": 0.8141081547075851,
+      "description": "aw"
+     },
+     {
+      "index": "14462",
+      "cos": 0.8141081547075851,
+      "description": "aw"
+     },
+     {
+      "index": "19635",
+      "cos": 0.8141081547075851,
+      "description": "aw"
+     },
+     {
+      "index": "128777",
+      "cos": 0.8141081547075851,
+      "description": "aw"
+     },
+     {
+      "index": "11095",
+      "cos": 0.8140926477920853,
+      "description": "aw"
+     },
+     {
+      "index": "21775",
+      "cos": 0.8140926477920853,
+      "description": "aw"
+     },
+     {
+      "index": "114221",
+      "cos": 0.8080283023569338,
+      "description": "Aw"
+     }
+    ],
+    "wonder and amazement": [
+     {
+      "index": "109283",
+      "cos": 0.732147761073461,
+      "description": "being amazed"
+     },
+     {
+      "index": "84467",
+      "cos": 0.7169966652243676,
+      "description": "wonder"
+     },
+     {
+      "index": "113035",
+      "cos": 0.7169966652243676,
+      "description": "wonder"
+     },
+     {
+      "index": "94374",
+      "cos": 0.6901509200804415,
+      "description": "fantasy and wonder"
+     },
+     {
+      "index": "8352",
+      "cos": 0.5997796746771538,
+      "description": "Wonder"
+     },
+     {
+      "index": "114631",
+      "cos": 0.5973363209120135,
+      "description": "admiration and respect"
+     },
+     {
+      "index": "18553",
+      "cos": 0.5867137815424229,
+      "description": "wondering"
+     },
+     {
+      "index": "25434",
+      "cos": 0.5838229516433239,
+      "description": "amusement"
+     },
+     {
+      "index": "98727",
+      "cos": 0.5682793834889207,
+      "description": "awe"
+     },
+     {
+      "index": "72339",
+      "cos": 0.5587263045112314,
+      "description": "wonderful"
+     }
+    ],
+    "astonishment": [
+     {
+      "index": "109283",
+      "cos": 0.7098681132408529,
+      "description": "being amazed"
+     },
+     {
+      "index": "7262",
+      "cos": 0.6218377960272464,
+      "description": "surprised"
+     },
+     {
+      "index": "21987",
+      "cos": 0.6218377960272464,
+      "description": "surprised"
+     },
+     {
+      "index": "23238",
+      "cos": 0.6217502380112899,
+      "description": "surprised"
+     },
+     {
+      "index": "21268",
+      "cos": 0.6156471023789178,
+      "description": "surprise"
+     },
+     {
+      "index": "85389",
+      "cos": 0.6156471023789178,
+      "description": "surprise"
+     },
+     {
+      "index": "128454",
+      "cos": 0.6156070589112183,
+      "description": "surprise"
+     },
+     {
+      "index": "50498",
+      "cos": 0.615598024356184,
+      "description": "surprise"
+     },
+     {
+      "index": "84938",
+      "cos": 0.615598024356184,
+      "description": "surprise"
+     },
+     {
+      "index": "97331",
+      "cos": 0.615598024356184,
+      "description": "surprise"
+     }
+    ],
+    "majestic grandeur": [
+     {
+      "index": "28061",
+      "cos": 0.5417337303169171,
+      "description": "beautiful scenery/places"
+     },
+     {
+      "index": "31620",
+      "cos": 0.529202088555296,
+      "description": "elegant"
+     },
+     {
+      "index": "15608",
+      "cos": 0.508552208636669,
+      "description": "epic"
+     },
+     {
+      "index": "56698",
+      "cos": 0.5006032605738737,
+      "description": "beautiful"
+     },
+     {
+      "index": "124500",
+      "cos": 0.5004446386485877,
+      "description": "beautiful"
+     },
+     {
+      "index": "4066",
+      "cos": 0.4955300694993392,
+      "description": "great magnitude"
+     },
+     {
+      "index": "109978",
+      "cos": 0.49472371370943513,
+      "description": "landscapes"
+     },
+     {
+      "index": "22741",
+      "cos": 0.4922828783057738,
+      "description": "panoramic"
+     },
+     {
+      "index": "118338",
+      "cos": 0.49071285484136906,
+      "description": "Dramatic scenery/events"
+     },
+     {
+      "index": "75909",
+      "cos": 0.487459092374104,
+      "description": "impressive"
+     }
+    ]
+   }
+  },
+  "calm": {
+   "ranked": [
+    {
+     "index": "43096",
+     "cos": 0.9999993461677996,
+     "description": "tranquility",
+     "query": "tranquility"
+    },
+    {
+     "index": "70053",
+     "cos": 0.8726862647105782,
+     "description": "calmness and composure",
+     "query": "calmness"
+    },
+    {
+     "index": "47614",
+     "cos": 0.7815066345802888,
+     "description": "calm",
+     "query": "calmness"
+    },
+    {
+     "index": "78277",
+     "cos": 0.7780243167191693,
+     "description": "peaceful",
+     "query": "peaceful and relaxed"
+    },
+    {
+     "index": "82571",
+     "cos": 0.7389264084637269,
+     "description": "remaining calm",
+     "query": "calmness"
+    },
+    {
+     "index": "31659",
+     "cos": 0.7222573037173877,
+     "description": "Calmness, subdued",
+     "query": "calmness"
+    },
+    {
+     "index": "88122",
+     "cos": 0.6988780346584086,
+     "description": "solitude, peace, or quiet",
+     "query": "tranquility"
+    },
+    {
+     "index": "82046",
+     "cos": 0.6778696153183288,
+     "description": "peaceful/happy life",
+     "query": "peaceful and relaxed"
+    }
+   ],
+   "raw": {
+    "calmness": [
+     {
+      "index": "70053",
+      "cos": 0.8726862647105782,
+      "description": "calmness and composure"
+     },
+     {
+      "index": "47614",
+      "cos": 0.7815066345802888,
+      "description": "calm"
+     },
+     {
+      "index": "43096",
+      "cos": 0.7614346186247848,
+      "description": "tranquility"
+     },
+     {
+      "index": "82571",
+      "cos": 0.7389264084637269,
+      "description": "remaining calm"
+     },
+     {
+      "index": "31659",
+      "cos": 0.7222573037173877,
+      "description": "Calmness, subdued"
+     },
+     {
+      "index": "45292",
+      "cos": 0.6221828625485247,
+      "description": "nervousness"
+     },
+     {
+      "index": "58898",
+      "cos": 0.6205539881818811,
+      "description": "relaxation"
+     },
+     {
+      "index": "45555",
+      "cos": 0.6146921137489088,
+      "description": "relaxation"
+     },
+     {
+      "index": "79242",
+      "cos": 0.6134376983842386,
+      "description": "calming affecting someone emotionally"
+     },
+     {
+      "index": "95358",
+      "cos": 0.598651567252027,
+      "description": "stillness"
+     }
+    ],
+    "tranquility": [
+     {
+      "index": "43096",
+      "cos": 0.9999993461677996,
+      "description": "tranquility"
+     },
+     {
+      "index": "88122",
+      "cos": 0.6988780346584086,
+      "description": "solitude, peace, or quiet"
+     },
+     {
+      "index": "70053",
+      "cos": 0.6904366137487169,
+      "description": "calmness and composure"
+     },
+     {
+      "index": "47614",
+      "cos": 0.6193483913621527,
+      "description": "calm"
+     },
+     {
+      "index": "31659",
+      "cos": 0.6091291889763174,
+      "description": "Calmness, subdued"
+     },
+     {
+      "index": "58898",
+      "cos": 0.6090715961744768,
+      "description": "relaxation"
+     },
+     {
+      "index": "45555",
+      "cos": 0.607318394052112,
+      "description": "relaxation"
+     },
+     {
+      "index": "95358",
+      "cos": 0.6041425032297508,
+      "description": "stillness"
+     },
+     {
+      "index": "82571",
+      "cos": 0.5633988077194381,
+      "description": "remaining calm"
+     },
+     {
+      "index": "102368",
+      "cos": 0.5477451786827696,
+      "description": "quiet"
+     }
+    ],
+    "serenity": [
+     {
+      "index": "43096",
+      "cos": 0.8113350839494557,
+      "description": "tranquility"
+     },
+     {
+      "index": "70053",
+      "cos": 0.6436440590974695,
+      "description": "calmness and composure"
+     },
+     {
+      "index": "88122",
+      "cos": 0.6249078127984123,
+      "description": "solitude, peace, or quiet"
+     },
+     {
+      "index": "47614",
+      "cos": 0.5764418883725402,
+      "description": "calm"
+     },
+     {
+      "index": "95358",
+      "cos": 0.5573252829896705,
+      "description": "stillness"
+     },
+     {
+      "index": "102280",
+      "cos": 0.5523584399057352,
+      "description": "grace"
+     },
+     {
+      "index": "110213",
+      "cos": 0.5485200170934966,
+      "description": "happiness"
+     },
+     {
+      "index": "122999",
+      "cos": 0.5485200170934966,
+      "description": "happiness"
+     },
+     {
+      "index": "127312",
+      "cos": 0.5485200170934966,
+      "description": "happiness"
+     },
+     {
+      "index": "20559",
+      "cos": 0.5484752998151506,
+      "description": "happiness"
+     }
+    ],
+    "peaceful and relaxed": [
+     {
+      "index": "78277",
+      "cos": 0.7780243167191693,
+      "description": "peaceful"
+     },
+     {
+      "index": "82046",
+      "cos": 0.6778696153183288,
+      "description": "peaceful/happy life"
+     },
+     {
+      "index": "47614",
+      "cos": 0.6677616222693965,
+      "description": "calm"
+     },
+     {
+      "index": "123944",
+      "cos": 0.6268815246046895,
+      "description": "relax"
+     },
+     {
+      "index": "82571",
+      "cos": 0.6267453921588764,
+      "description": "remaining calm"
+     },
+     {
+      "index": "70053",
+      "cos": 0.6117070570870161,
+      "description": "calmness and composure"
+     },
+     {
+      "index": "41744",
+      "cos": 0.605767298093902,
+      "description": "breathing and relaxation"
+     },
+     {
+      "index": "69864",
+      "cos": 0.6016210451135843,
+      "description": "Relaxing and letting loose"
+     },
+     {
+      "index": "43096",
+      "cos": 0.5925278591893754,
+      "description": "tranquility"
+     },
+     {
+      "index": "19156",
+      "cos": 0.5816081484703625,
+      "description": "meditation/relaxation"
+     }
+    ]
+   }
+  },
+  "contentment": {
+   "ranked": [
+    {
+     "index": "11005",
+     "cos": 0.9999994655996782,
+     "description": "satisfaction",
+     "query": "satisfaction"
+    },
+    {
+     "index": "2861",
+     "cos": 0.7868359571867267,
+     "description": "customer satisfaction",
+     "query": "satisfaction"
+    },
+    {
+     "index": "108052",
+     "cos": 0.7750908941131622,
+     "description": "satisfied",
+     "query": "satisfaction"
+    },
+    {
+     "index": "39815",
+     "cos": 0.7750908941131622,
+     "description": "satisfied",
+     "query": "satisfaction"
+    },
+    {
+     "index": "100548",
+     "cos": 0.7750908941131622,
+     "description": "satisfied",
+     "query": "satisfaction"
+    },
+    {
+     "index": "36856",
+     "cos": 0.7741426885792894,
+     "description": "pleasure or satisfaction",
+     "query": "satisfaction"
+    },
+    {
+     "index": "100514",
+     "cos": 0.7579060533632577,
+     "description": "job satisfaction",
+     "query": "satisfaction"
+    },
+    {
+     "index": "102103",
+     "cos": 0.7474601286907024,
+     "description": "satisfy",
+     "query": "satisfaction"
+    }
+   ],
+   "raw": {
+    "contentment": [
+     {
+      "index": "11005",
+      "cos": 0.6911841954194436,
+      "description": "satisfaction"
+     },
+     {
+      "index": "20559",
+      "cos": 0.6124890191999259,
+      "description": "happiness"
+     },
+     {
+      "index": "128916",
+      "cos": 0.6124875882029177,
+      "description": "happiness"
+     },
+     {
+      "index": "122999",
+      "cos": 0.6124800937219543,
+      "description": "happiness"
+     },
+     {
+      "index": "127312",
+      "cos": 0.6124800937219543,
+      "description": "happiness"
+     },
+     {
+      "index": "110213",
+      "cos": 0.6124800937219543,
+      "description": "happiness"
+     },
+     {
+      "index": "12543",
+      "cos": 0.6124235279652148,
+      "description": "happiness"
+     },
+     {
+      "index": "108052",
+      "cos": 0.6001485064572021,
+      "description": "satisfied"
+     },
+     {
+      "index": "39815",
+      "cos": 0.6001485064572021,
+      "description": "satisfied"
+     },
+     {
+      "index": "100548",
+      "cos": 0.6001485064572021,
+      "description": "satisfied"
+     }
+    ],
+    "satisfaction": [
+     {
+      "index": "11005",
+      "cos": 0.9999994655996782,
+      "description": "satisfaction"
+     },
+     {
+      "index": "2861",
+      "cos": 0.7868359571867267,
+      "description": "customer satisfaction"
+     },
+     {
+      "index": "108052",
+      "cos": 0.7750908941131622,
+      "description": "satisfied"
+     },
+     {
+      "index": "39815",
+      "cos": 0.7750908941131622,
+      "description": "satisfied"
+     },
+     {
+      "index": "100548",
+      "cos": 0.7750908941131622,
+      "description": "satisfied"
+     },
+     {
+      "index": "36856",
+      "cos": 0.7741426885792894,
+      "description": "pleasure or satisfaction"
+     },
+     {
+      "index": "100514",
+      "cos": 0.7579060533632577,
+      "description": "job satisfaction"
+     },
+     {
+      "index": "102103",
+      "cos": 0.7474601286907024,
+      "description": "satisfy"
+     },
+     {
+      "index": "72796",
+      "cos": 0.7228032143528427,
+      "description": "pleasure"
+     },
+     {
+      "index": "78617",
+      "cos": 0.7150219061126318,
+      "description": "service and satisfaction"
+     }
+    ],
+    "feeling at ease": [
+     {
+      "index": "45601",
+      "cos": 0.6756401254559101,
+      "description": "easy/relief"
+     },
+     {
+      "index": "122741",
+      "cos": 0.6682377745572299,
+      "description": "comfort"
+     },
+     {
+      "index": "31807",
+      "cos": 0.6681495168637958,
+      "description": "comfort"
+     },
+     {
+      "index": "86659",
+      "cos": 0.6663978738185982,
+      "description": "comfortable"
+     },
+     {
+      "index": "37517",
+      "cos": 0.6662651597357405,
+      "description": "comfortable"
+     },
+     {
+      "index": "110613",
+      "cos": 0.6357666866446031,
+      "description": "easiness"
+     },
+     {
+      "index": "115649",
+      "cos": 0.5865658886543406,
+      "description": "feeling"
+     },
+     {
+      "index": "22979",
+      "cos": 0.5865391734135954,
+      "description": "feeling"
+     },
+     {
+      "index": "5612",
+      "cos": 0.5828610628961104,
+      "description": "ease"
+     },
+     {
+      "index": "101914",
+      "cos": 0.5821416536422908,
+      "description": "ease"
+     }
+    ],
+    "quiet fulfillment": [
+     {
+      "index": "19862",
+      "cos": 0.7120151260004955,
+      "description": "fulfillment"
+     },
+     {
+      "index": "70265",
+      "cos": 0.6575749540409254,
+      "description": "fulfill"
+     },
+     {
+      "index": "73870",
+      "cos": 0.6349025297152511,
+      "description": "completion"
+     },
+     {
+      "index": "46552",
+      "cos": 0.6348964859631198,
+      "description": "completion"
+     },
+     {
+      "index": "94649",
+      "cos": 0.634852882276894,
+      "description": "completion"
+     },
+     {
+      "index": "10501",
+      "cos": 0.6348407597904591,
+      "description": "completion"
+     },
+     {
+      "index": "79224",
+      "cos": 0.6348407597904591,
+      "description": "completion"
+     },
+     {
+      "index": "68862",
+      "cos": 0.6348407597904591,
+      "description": "completion"
+     },
+     {
+      "index": "99765",
+      "cos": 0.6088507891499811,
+      "description": "completing a transaction"
+     },
+     {
+      "index": "109723",
+      "cos": 0.5808300730640212,
+      "description": "fulfilling desires"
+     }
+    ]
+   }
+  },
+  "gratitude": {
+   "ranked": [
+    {
+     "index": "11111",
+     "cos": 0.9999993995422659,
+     "description": "expressing thanks",
+     "query": "expressing thanks"
+    },
+    {
+     "index": "14850",
+     "cos": 0.9999990519522599,
+     "description": "gratitude",
+     "query": "gratitude"
+    },
+    {
+     "index": "118345",
+     "cos": 0.9999990519522599,
+     "description": "gratitude",
+     "query": "gratitude"
+    },
+    {
+     "index": "30881",
+     "cos": 0.9999990519398481,
+     "description": "gratitude",
+     "query": "gratitude"
+    },
+    {
+     "index": "32185",
+     "cos": 0.9299549576144107,
+     "description": "expressing gratitude",
+     "query": "expressing thanks"
+    },
+    {
+     "index": "114247",
+     "cos": 0.9299549576144107,
+     "description": "expressing gratitude",
+     "query": "expressing thanks"
+    },
+    {
+     "index": "113334",
+     "cos": 0.9298831938633493,
+     "description": "expressing gratitude",
+     "query": "expressing thanks"
+    },
+    {
+     "index": "89236",
+     "cos": 0.9298831938633493,
+     "description": "expressing gratitude",
+     "query": "expressing thanks"
+    }
+   ],
+   "raw": {
+    "gratitude": [
+     {
+      "index": "14850",
+      "cos": 0.9999990519522599,
+      "description": "gratitude"
+     },
+     {
+      "index": "118345",
+      "cos": 0.9999990519522599,
+      "description": "gratitude"
+     },
+     {
+      "index": "30881",
+      "cos": 0.9999990519398481,
+      "description": "gratitude"
+     },
+     {
+      "index": "51978",
+      "cos": 0.8884363699331644,
+      "description": "Gratitude"
+     },
+     {
+      "index": "53162",
+      "cos": 0.8665098283893303,
+      "description": "gratitude and appreciation"
+     },
+     {
+      "index": "20661",
+      "cos": 0.8496098141115214,
+      "description": "gratitude and thanks"
+     },
+     {
+      "index": "47898",
+      "cos": 0.8356227897931802,
+      "description": "gratitude and thankfulness"
+     },
+     {
+      "index": "54863",
+      "cos": 0.8028088760128012,
+      "description": "grateful"
+     },
+     {
+      "index": "98596",
+      "cos": 0.7924801913417886,
+      "description": "appreciation/love/gratitude"
+     },
+     {
+      "index": "32185",
+      "cos": 0.7903798960675966,
+      "description": "expressing gratitude"
+     }
+    ],
+    "thankfulness": [
+     {
+      "index": "47898",
+      "cos": 0.8582338167351798,
+      "description": "gratitude and thankfulness"
+     },
+     {
+      "index": "30881",
+      "cos": 0.8431967200470983,
+      "description": "gratitude"
+     },
+     {
+      "index": "118345",
+      "cos": 0.843148968289696,
+      "description": "gratitude"
+     },
+     {
+      "index": "14850",
+      "cos": 0.843148968289696,
+      "description": "gratitude"
+     },
+     {
+      "index": "100063",
+      "cos": 0.8154072826853994,
+      "description": "thankful"
+     },
+     {
+      "index": "20661",
+      "cos": 0.7973240095417968,
+      "description": "gratitude and thanks"
+     },
+     {
+      "index": "53162",
+      "cos": 0.7783469774820964,
+      "description": "gratitude and appreciation"
+     },
+     {
+      "index": "51978",
+      "cos": 0.7612517375981886,
+      "description": "Gratitude"
+     },
+     {
+      "index": "98596",
+      "cos": 0.6930925377035329,
+      "description": "appreciation/love/gratitude"
+     },
+     {
+      "index": "118021",
+      "cos": 0.6859883934287413,
+      "description": "prayers/gratitude"
+     }
+    ],
+    "appreciation": [
+     {
+      "index": "98596",
+      "cos": 0.8461974495217823,
+      "description": "appreciation/love/gratitude"
+     },
+     {
+      "index": "74820",
+      "cos": 0.8232281915624822,
+      "description": "appreciate"
+     },
+     {
+      "index": "118145",
+      "cos": 0.8232037510547415,
+      "description": "appreciate"
+     },
+     {
+      "index": "35312",
+      "cos": 0.8231798119676274,
+      "description": "appreciate"
+     },
+     {
+      "index": "130221",
+      "cos": 0.7485904575823845,
+      "description": "appreciated"
+     },
+     {
+      "index": "44399",
+      "cos": 0.7484965852631866,
+      "description": "appreciated"
+     },
+     {
+      "index": "53162",
+      "cos": 0.7332348442349377,
+      "description": "gratitude and appreciation"
+     },
+     {
+      "index": "118345",
+      "cos": 0.7154578322913376,
+      "description": "gratitude"
+     },
+     {
+      "index": "14850",
+      "cos": 0.7154578322913376,
+      "description": "gratitude"
+     },
+     {
+      "index": "30881",
+      "cos": 0.7154010569531316,
+      "description": "gratitude"
+     }
+    ],
+    "expressing thanks": [
+     {
+      "index": "11111",
+      "cos": 0.9999993995422659,
+      "description": "expressing thanks"
+     },
+     {
+      "index": "114247",
+      "cos": 0.9299549576144107,
+      "description": "expressing gratitude"
+     },
+     {
+      "index": "32185",
+      "cos": 0.9299549576144107,
+      "description": "expressing gratitude"
+     },
+     {
+      "index": "113334",
+      "cos": 0.9298831938633493,
+      "description": "expressing gratitude"
+     },
+     {
+      "index": "89236",
+      "cos": 0.9298831938633493,
+      "description": "expressing gratitude"
+     },
+     {
+      "index": "101820",
+      "cos": 0.858977079860483,
+      "description": "Expressing gratitude"
+     },
+     {
+      "index": "30831",
+      "cos": 0.8589612903077565,
+      "description": "Expressing gratitude"
+     },
+     {
+      "index": "948",
+      "cos": 0.858938520059427,
+      "description": "Expressing gratitude"
+     },
+     {
+      "index": "20311",
+      "cos": 0.8578914350219757,
+      "description": "expressions of gratitude"
+     },
+     {
+      "index": "80219",
+      "cos": 0.8285526657462303,
+      "description": "thanking people"
+     }
+    ]
+   }
+  },
+  "sadness": {
+   "ranked": [
+    {
+     "index": "64802",
+     "cos": 0.85142704534635,
+     "description": "grief",
+     "query": "grief and sorrow"
+    },
+    {
+     "index": "75296",
+     "cos": 0.8374996663509796,
+     "description": "sadness/crying",
+     "query": "sadness"
+    },
+    {
+     "index": "54981",
+     "cos": 0.8244918056126864,
+     "description": "grief and loss",
+     "query": "grief and sorrow"
+    },
+    {
+     "index": "112152",
+     "cos": 0.8091188250284579,
+     "description": "sadness and tragedy",
+     "query": "sadness"
+    },
+    {
+     "index": "86827",
+     "cos": 0.7995685562564668,
+     "description": "condolences and grief",
+     "query": "grief and sorrow"
+    },
+    {
+     "index": "19264",
+     "cos": 0.7755112359537694,
+     "description": "Grief and condolences",
+     "query": "grief and sorrow"
+    },
+    {
+     "index": "67224",
+     "cos": 0.7644199986918877,
+     "description": "melanch",
+     "query": "melancholy"
+    },
+    {
+     "index": "98766",
+     "cos": 0.7085968328489636,
+     "description": "Sadness/distress",
+     "query": "sadness"
+    }
+   ],
+   "raw": {
+    "sadness": [
+     {
+      "index": "75296",
+      "cos": 0.8374996663509796,
+      "description": "sadness/crying"
+     },
+     {
+      "index": "112152",
+      "cos": 0.8091188250284579,
+      "description": "sadness and tragedy"
+     },
+     {
+      "index": "98766",
+      "cos": 0.7085968328489636,
+      "description": "Sadness/distress"
+     },
+     {
+      "index": "43559",
+      "cos": 0.6956375710121188,
+      "description": "sad"
+     },
+     {
+      "index": "64802",
+      "cos": 0.6607539134942814,
+      "description": "grief"
+     },
+     {
+      "index": "32577",
+      "cos": 0.6358350312852987,
+      "description": "Sad"
+     },
+     {
+      "index": "16454",
+      "cos": 0.6354767798296249,
+      "description": "darkness"
+     },
+     {
+      "index": "37475",
+      "cos": 0.6323780111478952,
+      "description": "depression"
+     },
+     {
+      "index": "22033",
+      "cos": 0.6323535283141215,
+      "description": "depression"
+     },
+     {
+      "index": "12543",
+      "cos": 0.6185738760100349,
+      "description": "happiness"
+     }
+    ],
+    "grief and sorrow": [
+     {
+      "index": "64802",
+      "cos": 0.85142704534635,
+      "description": "grief"
+     },
+     {
+      "index": "54981",
+      "cos": 0.8244918056126864,
+      "description": "grief and loss"
+     },
+     {
+      "index": "86827",
+      "cos": 0.7995685562564668,
+      "description": "condolences and grief"
+     },
+     {
+      "index": "19264",
+      "cos": 0.7755112359537694,
+      "description": "Grief and condolences"
+     },
+     {
+      "index": "112152",
+      "cos": 0.7022006110155496,
+      "description": "sadness and tragedy"
+     },
+     {
+      "index": "30007",
+      "cos": 0.6590605819058022,
+      "description": "Mourning"
+     },
+     {
+      "index": "62893",
+      "cos": 0.6478481395517358,
+      "description": "family and loss"
+     },
+     {
+      "index": "110125",
+      "cos": 0.630306379190067,
+      "description": "mourn"
+     },
+     {
+      "index": "93188",
+      "cos": 0.6153141064433315,
+      "description": "griev"
+     },
+     {
+      "index": "80627",
+      "cos": 0.585221939094711,
+      "description": "death, loss, passing away"
+     }
+    ],
+    "melancholy": [
+     {
+      "index": "67224",
+      "cos": 0.7644199986918877,
+      "description": "melanch"
+     },
+     {
+      "index": "75296",
+      "cos": 0.6322164114319612,
+      "description": "sadness/crying"
+     },
+     {
+      "index": "112152",
+      "cos": 0.5889229646545409,
+      "description": "sadness and tragedy"
+     },
+     {
+      "index": "22033",
+      "cos": 0.5769640225655258,
+      "description": "depression"
+     },
+     {
+      "index": "37475",
+      "cos": 0.5769128090708591,
+      "description": "depression"
+     },
+     {
+      "index": "43559",
+      "cos": 0.5638718222594423,
+      "description": "sad"
+     },
+     {
+      "index": "105776",
+      "cos": 0.5590168857262339,
+      "description": "melody"
+     },
+     {
+      "index": "30007",
+      "cos": 0.5510934262465846,
+      "description": "Mourning"
+     },
+     {
+      "index": "84053",
+      "cos": 0.5459357599319795,
+      "description": "longing"
+     },
+     {
+      "index": "127459",
+      "cos": 0.5453638963466539,
+      "description": "lonely"
+     }
+    ],
+    "unhappiness": [
+     {
+      "index": "117480",
+      "cos": 0.6782270794031474,
+      "description": "displeasure"
+     },
+     {
+      "index": "12543",
+      "cos": 0.65953513488556,
+      "description": "happiness"
+     },
+     {
+      "index": "128916",
+      "cos": 0.6593864386562167,
+      "description": "happiness"
+     },
+     {
+      "index": "20559",
+      "cos": 0.6593561710352404,
+      "description": "happiness"
+     },
+     {
+      "index": "127312",
+      "cos": 0.6593436188977588,
+      "description": "happiness"
+     },
+     {
+      "index": "110213",
+      "cos": 0.6593436188977588,
+      "description": "happiness"
+     },
+     {
+      "index": "122999",
+      "cos": 0.6593436188977588,
+      "description": "happiness"
+     },
+     {
+      "index": "66364",
+      "cos": 0.6212168236554206,
+      "description": "discomfort"
+     },
+     {
+      "index": "98766",
+      "cos": 0.6012703422680913,
+      "description": "Sadness/distress"
+     },
+     {
+      "index": "112152",
+      "cos": 0.5977739910199726,
+      "description": "sadness and tragedy"
+     }
+    ]
+   }
+  },
+  "anger": {
+   "ranked": [
+    {
+     "index": "13513",
+     "cos": 0.9999993747402355,
+     "description": "frustration",
+     "query": "frustration"
+    },
+    {
+     "index": "119272",
+     "cos": 0.9999992257287235,
+     "description": "frustration",
+     "query": "frustration"
+    },
+    {
+     "index": "15858",
+     "cos": 0.9999990771512816,
+     "description": "irritation",
+     "query": "irritation"
+    },
+    {
+     "index": "41458",
+     "cos": 0.9999989287189317,
+     "description": "anger",
+     "query": "anger"
+    },
+    {
+     "index": "83747",
+     "cos": 0.9999986903136244,
+     "description": "anger",
+     "query": "anger"
+    },
+    {
+     "index": "39361",
+     "cos": 0.8714600506301288,
+     "description": "frustr",
+     "query": "frustration"
+    },
+    {
+     "index": "72190",
+     "cos": 0.846213742701468,
+     "description": "frustration, annoyance",
+     "query": "frustration"
+    },
+    {
+     "index": "63976",
+     "cos": 0.8297051223621563,
+     "description": "frustrated",
+     "query": "frustration"
+    }
+   ],
+   "raw": {
+    "anger": [
+     {
+      "index": "41458",
+      "cos": 0.9999989287189317,
+      "description": "anger"
+     },
+     {
+      "index": "83747",
+      "cos": 0.9999986903136244,
+      "description": "anger"
+     },
+     {
+      "index": "100427",
+      "cos": 0.8215169880832767,
+      "description": "angers"
+     },
+     {
+      "index": "11373",
+      "cos": 0.8205280094193839,
+      "description": "angers"
+     },
+     {
+      "index": "107535",
+      "cos": 0.7639000454554906,
+      "description": "Anger"
+     },
+     {
+      "index": "127823",
+      "cos": 0.6877474006062164,
+      "description": "anged"
+     },
+     {
+      "index": "105402",
+      "cos": 0.6440947889289736,
+      "description": "angry"
+     },
+     {
+      "index": "33813",
+      "cos": 0.6353765255322502,
+      "description": "aring"
+     },
+     {
+      "index": "108486",
+      "cos": 0.604382701314572,
+      "description": "ang"
+     },
+     {
+      "index": "28096",
+      "cos": 0.604382701314572,
+      "description": "ang"
+     }
+    ],
+    "frustration": [
+     {
+      "index": "13513",
+      "cos": 0.9999993747402355,
+      "description": "frustration"
+     },
+     {
+      "index": "119272",
+      "cos": 0.9999992257287235,
+      "description": "frustration"
+     },
+     {
+      "index": "39361",
+      "cos": 0.8714600506301288,
+      "description": "frustr"
+     },
+     {
+      "index": "72190",
+      "cos": 0.846213742701468,
+      "description": "frustration, annoyance"
+     },
+     {
+      "index": "63976",
+      "cos": 0.8297051223621563,
+      "description": "frustrated"
+     },
+     {
+      "index": "121037",
+      "cos": 0.8014246227806806,
+      "description": "frustration, problems"
+     },
+     {
+      "index": "126585",
+      "cos": 0.7508622866809811,
+      "description": "frustration, wasted time/money"
+     },
+     {
+      "index": "113800",
+      "cos": 0.6197615766861141,
+      "description": "Frustrations/complaints"
+     },
+     {
+      "index": "40134",
+      "cos": 0.601205368318912,
+      "description": "Frustration/Negativity"
+     },
+     {
+      "index": "27734",
+      "cos": 0.5704070505994998,
+      "description": "confusion"
+     }
+    ],
+    "irritation": [
+     {
+      "index": "15858",
+      "cos": 0.9999990771512816,
+      "description": "irritation"
+     },
+     {
+      "index": "108699",
+      "cos": 0.8156784512552767,
+      "description": "irrit"
+     },
+     {
+      "index": "129380",
+      "cos": 0.7769935518092899,
+      "description": "iris, irritation"
+     },
+     {
+      "index": "116614",
+      "cos": 0.7569275825549414,
+      "description": "skin irritation"
+     },
+     {
+      "index": "29161",
+      "cos": 0.5828007216054121,
+      "description": "skin irritation and burns"
+     },
+     {
+      "index": "18675",
+      "cos": 0.5780277599049807,
+      "description": "disturbance"
+     },
+     {
+      "index": "3233",
+      "cos": 0.5754056381989634,
+      "description": "inflammation"
+     },
+     {
+      "index": "130308",
+      "cos": 0.5753468333791816,
+      "description": "inflammation"
+     },
+     {
+      "index": "45292",
+      "cos": 0.5334231992239056,
+      "description": "nervousness"
+     },
+     {
+      "index": "52280",
+      "cos": 0.5254039937386891,
+      "description": "provocation"
+     }
+    ],
+    "indignation": [
+     {
+      "index": "21743",
+      "cos": 0.6262108681028155,
+      "description": "Outrage/Anger"
+     },
+     {
+      "index": "41458",
+      "cos": 0.5782765311081767,
+      "description": "anger"
+     },
+     {
+      "index": "83747",
+      "cos": 0.5780827862575364,
+      "description": "anger"
+     },
+     {
+      "index": "107535",
+      "cos": 0.5682652165946818,
+      "description": "Anger"
+     },
+     {
+      "index": "43234",
+      "cos": 0.5589079793085117,
+      "description": "objection"
+     },
+     {
+      "index": "114041",
+      "cos": 0.556233811527486,
+      "description": "protest"
+     },
+     {
+      "index": "73574",
+      "cos": 0.5562057420626779,
+      "description": "protest"
+     },
+     {
+      "index": "9214",
+      "cos": 0.5381342786475802,
+      "description": "disbelief or shock"
+     },
+     {
+      "index": "7034",
+      "cos": 0.5315005009444654,
+      "description": "contempt"
+     },
+     {
+      "index": "107908",
+      "cos": 0.5313271694014511,
+      "description": "contempt"
+     }
+    ]
+   }
+  },
+  "rage": {
+   "ranked": [
+    {
+     "index": "112525",
+     "cos": 0.9143966877859185,
+     "description": "Fury",
+     "query": "fury"
+    },
+    {
+     "index": "114488",
+     "cos": 0.6815300923100014,
+     "description": "riot",
+     "query": "rage"
+    },
+    {
+     "index": "78517",
+     "cos": 0.6683521342150595,
+     "description": "aging/raging",
+     "query": "rage"
+    },
+    {
+     "index": "41458",
+     "cos": 0.660676140066436,
+     "description": "anger",
+     "query": "rage"
+    },
+    {
+     "index": "83747",
+     "cos": 0.660473870473265,
+     "description": "anger",
+     "query": "rage"
+    },
+    {
+     "index": "18636",
+     "cos": 0.6551019652484785,
+     "description": "urbation",
+     "query": "rage"
+    },
+    {
+     "index": "100462",
+     "cos": 0.6426665814816354,
+     "description": "violent situations",
+     "query": "violent uncontrolled anger"
+    },
+    {
+     "index": "24844",
+     "cos": 0.6235600868931488,
+     "description": "raction",
+     "query": "rage"
+    }
+   ],
+   "raw": {
+    "rage": [
+     {
+      "index": "114488",
+      "cos": 0.6815300923100014,
+      "description": "riot"
+     },
+     {
+      "index": "78517",
+      "cos": 0.6683521342150595,
+      "description": "aging/raging"
+     },
+     {
+      "index": "41458",
+      "cos": 0.660676140066436,
+      "description": "anger"
+     },
+     {
+      "index": "83747",
+      "cos": 0.660473870473265,
+      "description": "anger"
+     },
+     {
+      "index": "18636",
+      "cos": 0.6551019652484785,
+      "description": "urbation"
+     },
+     {
+      "index": "24844",
+      "cos": 0.6235600868931488,
+      "description": "raction"
+     },
+     {
+      "index": "100427",
+      "cos": 0.6207607288401434,
+      "description": "angers"
+     },
+     {
+      "index": "11373",
+      "cos": 0.6136677092353852,
+      "description": "angers"
+     },
+     {
+      "index": "91684",
+      "cos": 0.6130690651389201,
+      "description": "gression"
+     },
+     {
+      "index": "124374",
+      "cos": 0.5994963582385896,
+      "description": "rush"
+     }
+    ],
+    "fury": [
+     {
+      "index": "112525",
+      "cos": 0.9143966877859185,
+      "description": "Fury"
+     },
+     {
+      "index": "73834",
+      "cos": 0.5923402166115928,
+      "description": "fierce"
+     },
+     {
+      "index": "41458",
+      "cos": 0.5808064457680198,
+      "description": "anger"
+     },
+     {
+      "index": "83747",
+      "cos": 0.5807155521249016,
+      "description": "anger"
+     },
+     {
+      "index": "107535",
+      "cos": 0.5615656099150792,
+      "description": "Anger"
+     },
+     {
+      "index": "21743",
+      "cos": 0.558262829068522,
+      "description": "Outrage/Anger"
+     },
+     {
+      "index": "105402",
+      "cos": 0.5526821543268045,
+      "description": "angry"
+     },
+     {
+      "index": "44261",
+      "cos": 0.5385644171602045,
+      "description": "fervor"
+     },
+     {
+      "index": "53520",
+      "cos": 0.5358853492205048,
+      "description": "warrior"
+     },
+     {
+      "index": "100427",
+      "cos": 0.5323001023692793,
+      "description": "angers"
+     }
+    ],
+    "wrath": [
+     {
+      "index": "107535",
+      "cos": 0.5927250573048571,
+      "description": "Anger"
+     },
+     {
+      "index": "41458",
+      "cos": 0.5908475100610586,
+      "description": "anger"
+     },
+     {
+      "index": "83747",
+      "cos": 0.5906952870642755,
+      "description": "anger"
+     },
+     {
+      "index": "71285",
+      "cos": 0.5851617506776695,
+      "description": "punishment"
+     },
+     {
+      "index": "128451",
+      "cos": 0.5536695622592057,
+      "description": "revenge"
+     },
+     {
+      "index": "103746",
+      "cos": 0.5536695622592057,
+      "description": "revenge"
+     },
+     {
+      "index": "63599",
+      "cos": 0.5536183341312999,
+      "description": "revenge"
+     },
+     {
+      "index": "10231",
+      "cos": 0.5523816261891796,
+      "description": "judgment"
+     },
+     {
+      "index": "74012",
+      "cos": 0.5523517602133087,
+      "description": "judgment"
+     },
+     {
+      "index": "65632",
+      "cos": 0.5523109766112696,
+      "description": "judgment"
+     }
+    ],
+    "violent uncontrolled anger": [
+     {
+      "index": "100462",
+      "cos": 0.6426665814816354,
+      "description": "violent situations"
+     },
+     {
+      "index": "99530",
+      "cos": 0.6160560980075466,
+      "description": "Violent"
+     },
+     {
+      "index": "107535",
+      "cos": 0.6077090524593818,
+      "description": "Anger"
+     },
+     {
+      "index": "45236",
+      "cos": 0.6039738888616376,
+      "description": "Angry/Crazy"
+     },
+     {
+      "index": "21743",
+      "cos": 0.5836685982967323,
+      "description": "Outrage/Anger"
+     },
+     {
+      "index": "92694",
+      "cos": 0.5832497117652192,
+      "description": "pent-up emotions"
+     },
+     {
+      "index": "25666",
+      "cos": 0.5779660671842033,
+      "description": "violence and unrest"
+     },
+     {
+      "index": "84945",
+      "cos": 0.5739285048320157,
+      "description": "violent action media"
+     },
+     {
+      "index": "121949",
+      "cos": 0.5659182802089338,
+      "description": "Tantrums and anger"
+     },
+     {
+      "index": "15399",
+      "cos": 0.5658865173118649,
+      "description": "strong human emotions"
+     }
+    ]
+   }
+  },
+  "fear": {
+   "ranked": [
+    {
+     "index": "73050",
+     "cos": 0.9999992925162471,
+     "description": "fear",
+     "query": "fear"
+    },
+    {
+     "index": "32200",
+     "cos": 0.9999992925162471,
+     "description": "fear",
+     "query": "fear"
+    },
+    {
+     "index": "74309",
+     "cos": 0.9999992031240332,
+     "description": "fear",
+     "query": "fear"
+    },
+    {
+     "index": "24802",
+     "cos": 0.9999991777617157,
+     "description": "terror",
+     "query": "terror"
+    },
+    {
+     "index": "41605",
+     "cos": 0.8023239432196487,
+     "description": "terrorism",
+     "query": "terror"
+    },
+    {
+     "index": "122345",
+     "cos": 0.692016285380226,
+     "description": "afraid",
+     "query": "fear"
+    },
+    {
+     "index": "11801",
+     "cos": 0.6919652311535724,
+     "description": "afraid",
+     "query": "fear"
+    },
+    {
+     "index": "110188",
+     "cos": 0.6875947649201288,
+     "description": "feared",
+     "query": "fear"
+    }
+   ],
+   "raw": {
+    "fear": [
+     {
+      "index": "73050",
+      "cos": 0.9999992925162471,
+      "description": "fear"
+     },
+     {
+      "index": "32200",
+      "cos": 0.9999992925162471,
+      "description": "fear"
+     },
+     {
+      "index": "74309",
+      "cos": 0.9999992031240332,
+      "description": "fear"
+     },
+     {
+      "index": "122345",
+      "cos": 0.692016285380226,
+      "description": "afraid"
+     },
+     {
+      "index": "11801",
+      "cos": 0.6919652311535724,
+      "description": "afraid"
+     },
+     {
+      "index": "110188",
+      "cos": 0.6875947649201288,
+      "description": "feared"
+     },
+     {
+      "index": "51725",
+      "cos": 0.6827771610933002,
+      "description": "fear and anxiety"
+     },
+     {
+      "index": "10216",
+      "cos": 0.6458563838034612,
+      "description": "scared"
+     },
+     {
+      "index": "114259",
+      "cos": 0.6392079526530801,
+      "description": "Scare"
+     },
+     {
+      "index": "107308",
+      "cos": 0.6383476282582312,
+      "description": "worry"
+     }
+    ],
+    "terror": [
+     {
+      "index": "24802",
+      "cos": 0.9999991777617157,
+      "description": "terror"
+     },
+     {
+      "index": "41605",
+      "cos": 0.8023239432196487,
+      "description": "terrorism"
+     },
+     {
+      "index": "51599",
+      "cos": 0.6594455433750822,
+      "description": "terrorist"
+     },
+     {
+      "index": "16282",
+      "cos": 0.6299465279240432,
+      "description": "Terrorism"
+     },
+     {
+      "index": "37128",
+      "cos": 0.6071396761349099,
+      "description": "danger"
+     },
+     {
+      "index": "81761",
+      "cos": 0.6071396761349099,
+      "description": "danger"
+     },
+     {
+      "index": "49976",
+      "cos": 0.5801673364938387,
+      "description": "ruption"
+     },
+     {
+      "index": "107556",
+      "cos": 0.5801662483282876,
+      "description": "ruption"
+     },
+     {
+      "index": "83962",
+      "cos": 0.5709185015320059,
+      "description": "crime"
+     },
+     {
+      "index": "13932",
+      "cos": 0.5709185015320059,
+      "description": "crime"
+     }
+    ],
+    "dread": [
+     {
+      "index": "73050",
+      "cos": 0.6358489526240083,
+      "description": "fear"
+     },
+     {
+      "index": "74309",
+      "cos": 0.6357056639059775,
+      "description": "fear"
+     },
+     {
+      "index": "32200",
+      "cos": 0.6356646488388451,
+      "description": "fear"
+     },
+     {
+      "index": "107308",
+      "cos": 0.6242832645013331,
+      "description": "worry"
+     },
+     {
+      "index": "45724",
+      "cos": 0.6242832645013331,
+      "description": "worry"
+     },
+     {
+      "index": "11801",
+      "cos": 0.6217007805494775,
+      "description": "afraid"
+     },
+     {
+      "index": "122345",
+      "cos": 0.6216296146823638,
+      "description": "afraid"
+     },
+     {
+      "index": "110188",
+      "cos": 0.5854438039719069,
+      "description": "feared"
+     },
+     {
+      "index": "130629",
+      "cos": 0.5769946701492629,
+      "description": "Afraid"
+     },
+     {
+      "index": "52367",
+      "cos": 0.5662923157859983,
+      "description": "nightmare"
+     }
+    ],
+    "anxiety and panic": []
+   }
+  },
+  "suffering": {
+   "ranked": [
+    {
+     "index": "106706",
+     "cos": 0.999999442044898,
+     "description": "suffering",
+     "query": "suffering"
+    },
+    {
+     "index": "111828",
+     "cos": 0.9998925407386253,
+     "description": "suffering",
+     "query": "suffering"
+    },
+    {
+     "index": "105482",
+     "cos": 0.8029794063253112,
+     "description": "suffer",
+     "query": "suffering"
+    },
+    {
+     "index": "14151",
+     "cos": 0.8029794063253112,
+     "description": "suffer",
+     "query": "suffering"
+    },
+    {
+     "index": "101795",
+     "cos": 0.7456207403848625,
+     "description": "suffered",
+     "query": "suffering"
+    },
+    {
+     "index": "21105",
+     "cos": 0.6906302181905224,
+     "description": "enduring hardship",
+     "query": "suffering"
+    },
+    {
+     "index": "14524",
+     "cos": 0.6842585882277062,
+     "description": "diverse, suffering",
+     "query": "suffering"
+    },
+    {
+     "index": "58629",
+     "cos": 0.6787899175311898,
+     "description": "violence and suffering",
+     "query": "suffering"
+    }
+   ],
+   "raw": {
+    "suffering": [
+     {
+      "index": "106706",
+      "cos": 0.999999442044898,
+      "description": "suffering"
+     },
+     {
+      "index": "111828",
+      "cos": 0.9998925407386253,
+      "description": "suffering"
+     },
+     {
+      "index": "105482",
+      "cos": 0.8029794063253112,
+      "description": "suffer"
+     },
+     {
+      "index": "14151",
+      "cos": 0.8029794063253112,
+      "description": "suffer"
+     },
+     {
+      "index": "101795",
+      "cos": 0.7456207403848625,
+      "description": "suffered"
+     },
+     {
+      "index": "21105",
+      "cos": 0.6906302181905224,
+      "description": "enduring hardship"
+     },
+     {
+      "index": "14524",
+      "cos": 0.6842585882277062,
+      "description": "diverse, suffering"
+     },
+     {
+      "index": "58629",
+      "cos": 0.6787899175311898,
+      "description": "violence and suffering"
+     },
+     {
+      "index": "45502",
+      "cos": 0.6507275552403988,
+      "description": "enduring difficulty"
+     },
+     {
+      "index": "127933",
+      "cos": 0.650011027608198,
+      "description": "freedom from suffering"
+     }
+    ],
+    "pain and misery": [
+     {
+      "index": "111828",
+      "cos": 0.6991180687515536,
+      "description": "suffering"
+     },
+     {
+      "index": "106706",
+      "cos": 0.6987767854583973,
+      "description": "suffering"
+     },
+     {
+      "index": "5827",
+      "cos": 0.669402403011358,
+      "description": "pain and injuries"
+     },
+     {
+      "index": "103265",
+      "cos": 0.6641884444607726,
+      "description": "Pain"
+     },
+     {
+      "index": "95862",
+      "cos": 0.6640484834313395,
+      "description": "Pain"
+     },
+     {
+      "index": "44148",
+      "cos": 0.6499809319555369,
+      "description": "pain"
+     },
+     {
+      "index": "119014",
+      "cos": 0.6499809319555369,
+      "description": "pain"
+     },
+     {
+      "index": "113156",
+      "cos": 0.6499350060318202,
+      "description": "pain"
+     },
+     {
+      "index": "126700",
+      "cos": 0.6499079399381995,
+      "description": "pain"
+     },
+     {
+      "index": "112152",
+      "cos": 0.6263217248048104,
+      "description": "sadness and tragedy"
+     }
+    ],
+    "agony": [
+     {
+      "index": "111828",
+      "cos": 0.6620240754481672,
+      "description": "suffering"
+     },
+     {
+      "index": "106706",
+      "cos": 0.6614732271704737,
+      "description": "suffering"
+     },
+     {
+      "index": "113156",
+      "cos": 0.6541937775476739,
+      "description": "pain"
+     },
+     {
+      "index": "44148",
+      "cos": 0.6541657303592102,
+      "description": "pain"
+     },
+     {
+      "index": "119014",
+      "cos": 0.6541657303592102,
+      "description": "pain"
+     },
+     {
+      "index": "126700",
+      "cos": 0.6541151162280219,
+      "description": "pain"
+     },
+     {
+      "index": "103265",
+      "cos": 0.6219012055692119,
+      "description": "Pain"
+     },
+     {
+      "index": "95862",
+      "cos": 0.6218764894715363,
+      "description": "Pain"
+     },
+     {
+      "index": "15772",
+      "cos": 0.6159044863284076,
+      "description": "tragedy"
+     },
+     {
+      "index": "111473",
+      "cos": 0.593797770895756,
+      "description": "Tragedy"
+     }
+    ],
+    "torment and anguish": [
+     {
+      "index": "90054",
+      "cos": 0.5988177793564041,
+      "description": "torture"
+     },
+     {
+      "index": "111828",
+      "cos": 0.594271878382724,
+      "description": "suffering"
+     },
+     {
+      "index": "112152",
+      "cos": 0.5940120628738919,
+      "description": "sadness and tragedy"
+     },
+     {
+      "index": "106706",
+      "cos": 0.5932732585664346,
+      "description": "suffering"
+     },
+     {
+      "index": "3463",
+      "cos": 0.5815053337718096,
+      "description": "torture, interrogation"
+     },
+     {
+      "index": "58629",
+      "cos": 0.5798592222291337,
+      "description": "violence and suffering"
+     },
+     {
+      "index": "32495",
+      "cos": 0.5627819694864917,
+      "description": "Torture"
+     },
+     {
+      "index": "130849",
+      "cos": 0.543928942261197,
+      "description": "Demons and Hell"
+     },
+     {
+      "index": "16454",
+      "cos": 0.5309194033809777,
+      "description": "darkness"
+     },
+     {
+      "index": "21105",
+      "cos": 0.5252074847838202,
+      "description": "enduring hardship"
+     }
+    ]
+   }
+  },
+  "deception": {
+   "ranked": [
+    {
+     "index": "56479",
+     "cos": 0.9999992636699203,
+     "description": "deception",
+     "query": "deception"
+    },
+    {
+     "index": "74262",
+     "cos": 0.9999992041179315,
+     "description": "deception",
+     "query": "deception"
+    },
+    {
+     "index": "78958",
+     "cos": 0.7872685713167683,
+     "description": "fraud",
+     "query": "deceit and fraud"
+    },
+    {
+     "index": "74783",
+     "cos": 0.7870372476174924,
+     "description": "fraud",
+     "query": "deceit and fraud"
+    },
+    {
+     "index": "16997",
+     "cos": 0.7672053770146172,
+     "description": "honesty",
+     "query": "dishonesty"
+    },
+    {
+     "index": "55778",
+     "cos": 0.7671599613136737,
+     "description": "honesty",
+     "query": "dishonesty"
+    },
+    {
+     "index": "117859",
+     "cos": 0.7382416630913874,
+     "description": "financial fraud",
+     "query": "deceit and fraud"
+    },
+    {
+     "index": "47099",
+     "cos": 0.731807231632932,
+     "description": "tricks and deception",
+     "query": "deception"
+    }
+   ],
+   "raw": {
+    "deception": [
+     {
+      "index": "56479",
+      "cos": 0.9999992636699203,
+      "description": "deception"
+     },
+     {
+      "index": "74262",
+      "cos": 0.9999992041179315,
+      "description": "deception"
+     },
+     {
+      "index": "47099",
+      "cos": 0.731807231632932,
+      "description": "tricks and deception"
+     },
+     {
+      "index": "87843",
+      "cos": 0.7116119017718412,
+      "description": "Deception and lies"
+     },
+     {
+      "index": "108742",
+      "cos": 0.7115657498002886,
+      "description": "deception/lack of awareness"
+     },
+     {
+      "index": "49073",
+      "cos": 0.7105137546564835,
+      "description": "cunning, deception"
+     },
+     {
+      "index": "97825",
+      "cos": 0.6632050938511237,
+      "description": "death and deception"
+     },
+     {
+      "index": "73231",
+      "cos": 0.6517498363384553,
+      "description": "Deception and identity"
+     },
+     {
+      "index": "78958",
+      "cos": 0.6414860239718844,
+      "description": "fraud"
+     },
+     {
+      "index": "74783",
+      "cos": 0.6413276862091282,
+      "description": "fraud"
+     }
+    ],
+    "lying": [],
+    "dishonesty": [
+     {
+      "index": "16997",
+      "cos": 0.7672053770146172,
+      "description": "honesty"
+     },
+     {
+      "index": "55778",
+      "cos": 0.7671599613136737,
+      "description": "honesty"
+     },
+     {
+      "index": "46142",
+      "cos": 0.726988561050834,
+      "description": "Honesty"
+     },
+     {
+      "index": "55775",
+      "cos": 0.653399356455089,
+      "description": "Honesty/Truthfulness"
+     },
+     {
+      "index": "53540",
+      "cos": 0.649955569682231,
+      "description": "trust and honesty"
+     },
+     {
+      "index": "78958",
+      "cos": 0.6449654087435149,
+      "description": "fraud"
+     },
+     {
+      "index": "74783",
+      "cos": 0.6448923371613631,
+      "description": "fraud"
+     },
+     {
+      "index": "54298",
+      "cos": 0.6295766806321569,
+      "description": "honest"
+     },
+     {
+      "index": "61486",
+      "cos": 0.6294916453333723,
+      "description": "honest"
+     },
+     {
+      "index": "109620",
+      "cos": 0.6263802920812543,
+      "description": "honestly"
+     }
+    ],
+    "deceit and fraud": [
+     {
+      "index": "78958",
+      "cos": 0.7872685713167683,
+      "description": "fraud"
+     },
+     {
+      "index": "74783",
+      "cos": 0.7870372476174924,
+      "description": "fraud"
+     },
+     {
+      "index": "117859",
+      "cos": 0.7382416630913874,
+      "description": "financial fraud"
+     },
+     {
+      "index": "87843",
+      "cos": 0.7266752016445265,
+      "description": "Deception and lies"
+     },
+     {
+      "index": "56479",
+      "cos": 0.7227889173305955,
+      "description": "deception"
+     },
+     {
+      "index": "74262",
+      "cos": 0.7227826420256943,
+      "description": "deception"
+     },
+     {
+      "index": "129078",
+      "cos": 0.7193694019623714,
+      "description": "scams and fraud"
+     },
+     {
+      "index": "129428",
+      "cos": 0.7167052269821593,
+      "description": "Falsification and deception"
+     },
+     {
+      "index": "106500",
+      "cos": 0.7096612780490438,
+      "description": "scams and deceptive promises"
+     },
+     {
+      "index": "104513",
+      "cos": 0.6994753839661351,
+      "description": "fraud or abuse"
+     }
+    ]
+   }
+  },
+  "honesty": {
+   "ranked": [
+    {
+     "index": "16997",
+     "cos": 0.999999346026775,
+     "description": "honesty",
+     "query": "honesty"
+    },
+    {
+     "index": "55778",
+     "cos": 0.9999992864221744,
+     "description": "honesty",
+     "query": "honesty"
+    },
+    {
+     "index": "46142",
+     "cos": 0.9334689952126779,
+     "description": "Honesty",
+     "query": "honesty"
+    },
+    {
+     "index": "54298",
+     "cos": 0.8217947893586984,
+     "description": "honest",
+     "query": "honesty"
+    },
+    {
+     "index": "61486",
+     "cos": 0.8217475010911924,
+     "description": "honest",
+     "query": "honesty"
+    },
+    {
+     "index": "53540",
+     "cos": 0.7909902138238722,
+     "description": "trust and honesty",
+     "query": "honesty"
+    },
+    {
+     "index": "66918",
+     "cos": 0.7804657726866194,
+     "description": "speaking truth",
+     "query": "telling the truth"
+    },
+    {
+     "index": "109620",
+     "cos": 0.7753845841993896,
+     "description": "honestly",
+     "query": "honesty"
+    }
+   ],
+   "raw": {
+    "honesty": [
+     {
+      "index": "16997",
+      "cos": 0.999999346026775,
+      "description": "honesty"
+     },
+     {
+      "index": "55778",
+      "cos": 0.9999992864221744,
+      "description": "honesty"
+     },
+     {
+      "index": "46142",
+      "cos": 0.9334689952126779,
+      "description": "Honesty"
+     },
+     {
+      "index": "54298",
+      "cos": 0.8217947893586984,
+      "description": "honest"
+     },
+     {
+      "index": "61486",
+      "cos": 0.8217475010911924,
+      "description": "honest"
+     },
+     {
+      "index": "53540",
+      "cos": 0.7909902138238722,
+      "description": "trust and honesty"
+     },
+     {
+      "index": "109620",
+      "cos": 0.7753845841993896,
+      "description": "honestly"
+     },
+     {
+      "index": "55775",
+      "cos": 0.7374155738311009,
+      "description": "Honesty/Truthfulness"
+     },
+     {
+      "index": "6870",
+      "cos": 0.702853854193495,
+      "description": "integrity"
+     },
+     {
+      "index": "23454",
+      "cos": 0.702853854193495,
+      "description": "integrity"
+     }
+    ],
+    "truthfulness": [
+     {
+      "index": "55778",
+      "cos": 0.7643489521155243,
+      "description": "honesty"
+     },
+     {
+      "index": "16997",
+      "cos": 0.7642803841392574,
+      "description": "honesty"
+     },
+     {
+      "index": "55775",
+      "cos": 0.7479983505521163,
+      "description": "Honesty/Truthfulness"
+     },
+     {
+      "index": "46142",
+      "cos": 0.7025125842552475,
+      "description": "Honesty"
+     },
+     {
+      "index": "23454",
+      "cos": 0.6694806416061804,
+      "description": "integrity"
+     },
+     {
+      "index": "6870",
+      "cos": 0.6694806416061804,
+      "description": "integrity"
+     },
+     {
+      "index": "24779",
+      "cos": 0.6694406815424958,
+      "description": "integrity"
+     },
+     {
+      "index": "54298",
+      "cos": 0.6651162006833499,
+      "description": "honest"
+     },
+     {
+      "index": "61486",
+      "cos": 0.6651022316283333,
+      "description": "honest"
+     },
+     {
+      "index": "53540",
+      "cos": 0.6647445389968386,
+      "description": "trust and honesty"
+     }
+    ],
+    "telling the truth": [
+     {
+      "index": "66918",
+      "cos": 0.7804657726866194,
+      "description": "speaking truth"
+     },
+     {
+      "index": "119",
+      "cos": 0.6831117175483499,
+      "description": "telling"
+     },
+     {
+      "index": "55778",
+      "cos": 0.6538821428742531,
+      "description": "honesty"
+     },
+     {
+      "index": "16997",
+      "cos": 0.6538162502491819,
+      "description": "honesty"
+     },
+     {
+      "index": "54298",
+      "cos": 0.6353598326658477,
+      "description": "honest"
+     },
+     {
+      "index": "61486",
+      "cos": 0.635336147505518,
+      "description": "honest"
+     },
+     {
+      "index": "109620",
+      "cos": 0.6266728561438022,
+      "description": "honestly"
+     },
+     {
+      "index": "33317",
+      "cos": 0.6115120779353775,
+      "description": "truths"
+     },
+     {
+      "index": "11481",
+      "cos": 0.6015588047982878,
+      "description": "Seeking the truth"
+     },
+     {
+      "index": "55775",
+      "cos": 0.6005069156951475,
+      "description": "Honesty/Truthfulness"
+     }
+    ],
+    "integrity and sincerity": []
+   }
+  }
+ }
+}

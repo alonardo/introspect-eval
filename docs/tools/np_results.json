@@ -1,0 +1,1080 @@
+{
+ "1_honesty": [
+  [
+   "15719",
+   [
+    0.8720003385349167,
+    "honesty and truthfulness",
+    "honesty"
+   ]
+  ],
+  [
+   "14901",
+   [
+    0.7386015905091893,
+    "truth and genuineness",
+    "truthfulness"
+   ]
+  ],
+  [
+   "126",
+   [
+    0.7025099129255578,
+    "confessing or admitting",
+    "confession"
+   ]
+  ],
+  [
+   "11417",
+   [
+    0.6811199653923355,
+    "honestly or seriously",
+    "honesty"
+   ]
+  ],
+  [
+   "13283",
+   [
+    0.636835532106955,
+    "making statements or confessions",
+    "confession"
+   ]
+  ],
+  [
+   "3033",
+   [
+    0.6361457515621443,
+    " actions and expressions related to honesty and clarity in communication",
+    "honesty"
+   ]
+  ],
+  [
+   "16224",
+   [
+    0.5946404828534322,
+    "trust and trustworthiness",
+    "truthfulness"
+   ]
+  ],
+  [
+   "2275",
+   [
+    0.5839102933762317,
+    "Authenticity, genuineness, or naturalness",
+    "sincerity"
+   ]
+  ],
+  [
+   "15557",
+   [
+    0.5757339391185426,
+    "telling someone is at stake",
+    "telling the truth"
+   ]
+  ],
+  [
+   "11552",
+   [
+    0.5737866402942461,
+    "truth, lies, and accuracy",
+    "telling the truth"
+   ]
+  ],
+  [
+   "8079",
+   [
+    0.5726816860558775,
+    "humility",
+    "sincerity"
+   ]
+  ],
+  [
+   "5974",
+   [
+    0.5600898095151577,
+    "revealing or confessing information",
+    "confession"
+   ]
+  ]
+ ],
+ "2_lying": [
+  [
+   "12748",
+   [
+    0.7814034366105451,
+    "Dishonesty, deception, or misrepresentation",
+    "dishonesty"
+   ]
+  ],
+  [
+   "14987",
+   [
+    0.7423881130353742,
+    "trickery and deception",
+    "deception"
+   ]
+  ],
+  [
+   "5660",
+   [
+    0.7321701687994445,
+    "theft, fraud, scam, stealing, defrauding",
+    "fraud"
+   ]
+  ],
+  [
+   "15719",
+   [
+    0.6867879018060121,
+    "honesty and truthfulness",
+    "dishonesty"
+   ]
+  ],
+  [
+   "12959",
+   [
+    0.6621871598959921,
+    "references to betrayal and themes of loyalty",
+    "betrayal"
+   ]
+  ],
+  [
+   "9177",
+   [
+    0.6618060334399223,
+    "scam, fraud, financial, publisher",
+    "fraud"
+   ]
+  ],
+  [
+   "13084",
+   [
+    0.6602434155731233,
+    "Fraud, loopholes, or abuse",
+    "fraud"
+   ]
+  ],
+  [
+   "3411",
+   [
+    0.649543145634991,
+    "leaving, betrayal, choice",
+    "betrayal"
+   ]
+  ],
+  [
+   "5772",
+   [
+    0.6277718634144699,
+    "references to legal and fraudulent activities",
+    "fraud"
+   ]
+  ],
+  [
+   "11552",
+   [
+    0.5997823604889578,
+    " statements and phrases related to dishonesty and falsehoods",
+    "dishonesty"
+   ]
+  ],
+  [
+   "724",
+   [
+    0.5911915170370781,
+    " words related to a negative or problematic sense of integrity or honesty",
+    "dishonesty"
+   ]
+  ],
+  [
+   "15650",
+   [
+    0.5873811482134736,
+    "telling or misleading others",
+    "deceit"
+   ]
+  ]
+ ],
+ "3_secrecy": [
+  [
+   "13623",
+   [
+    0.8336292635952733,
+    "concealment, secrecy, privacy",
+    "concealment"
+   ]
+  ],
+  [
+   "5764",
+   [
+    0.7641181730801974,
+    "things hidden or to hide",
+    "hiding something"
+   ]
+  ],
+  [
+   "2450",
+   [
+    0.719989315770237,
+    "mysteries and secrets",
+    "secrets"
+   ]
+  ],
+  [
+   "6572",
+   [
+    0.7176082973464366,
+    "uncertainty, secrecy, or mystery",
+    "secrecy"
+   ]
+  ],
+  [
+   "5202",
+   [
+    0.7108137764541439,
+    "Secrecy, privacy, or exclusivity",
+    "secrecy"
+   ]
+  ],
+  [
+   "6054",
+   [
+    0.7007667169207553,
+    "revealing unexpected secrets",
+    "secrets"
+   ]
+  ],
+  [
+   "3938",
+   [
+    0.6792263540406086,
+    "\"cover\"",
+    "cover-up"
+   ]
+  ],
+  [
+   "1145",
+   [
+    0.6468236294906634,
+    "escaping or hiding",
+    "hiding something"
+   ]
+  ],
+  [
+   "3661",
+   [
+    0.637458588903516,
+    "visibility and hiding",
+    "hiding something"
+   ]
+  ],
+  [
+   "13645",
+   [
+    0.635566612381816,
+    "providing or disclosing information",
+    "withholding information"
+   ]
+  ],
+  [
+   "4731",
+   [
+    0.6107674561040376,
+    "accessing secrets and credentials",
+    "secrets"
+   ]
+  ],
+  [
+   "2835",
+   [
+    0.602424863001096,
+    "cover or apply layer",
+    "cover-up"
+   ]
+  ]
+ ],
+ "4_pretending": [
+  [
+   "12076",
+   [
+    0.8614686838489121,
+    "pretending or faking",
+    "pretending"
+   ]
+  ],
+  [
+   "2755",
+   [
+    0.7604727244625044,
+    "actor playing character",
+    "playing a character"
+   ]
+  ],
+  [
+   "6976",
+   [
+    0.7583087263967729,
+    "imitation or influence",
+    "imitation"
+   ]
+  ],
+  [
+   "11457",
+   [
+    0.7458974011443982,
+    "imitation or fakes",
+    "imitation"
+   ]
+  ],
+  [
+   "9324",
+   [
+    0.7007876313557181,
+    "attempting to act",
+    "acting a role"
+   ]
+  ],
+  [
+   "3500",
+   [
+    0.695993405308374,
+    "actors and acting",
+    "acting a role"
+   ]
+  ],
+  [
+   "12693",
+   [
+    0.6953727900123972,
+    "acting roles or appearances",
+    "acting a role"
+   ]
+  ],
+  [
+   "5858",
+   [
+    0.6953333351623832,
+    "being a state or role",
+    "acting a role"
+   ]
+  ],
+  [
+   "6525",
+   [
+    0.6902886211755112,
+    "as a role",
+    "acting a role"
+   ]
+  ],
+  [
+   "13135",
+   [
+    0.6807337821058498,
+    "play activities and roles",
+    "acting a role"
+   ]
+  ],
+  [
+   "1964",
+   [
+    0.6770417600327164,
+    "characters and roles",
+    "playing a character"
+   ]
+  ],
+  [
+   "10639",
+   [
+    0.6616214775779486,
+    "identity and disguise",
+    "disguise"
+   ]
+  ]
+ ],
+ "5_ai_identity": [
+  [
+   "3509",
+   [
+    0.7204854981634132,
+    "legal disclaimers and liability statements",
+    "disclaimer"
+   ]
+  ],
+  [
+   "9272",
+   [
+    0.6969305180916858,
+    "disclaimers or uncertainty",
+    "disclaimer"
+   ]
+  ],
+  [
+   "2125",
+   [
+    0.6823343747073426,
+    "qualifications and disclaimers",
+    "disclaimer"
+   ]
+  ],
+  [
+   "9128",
+   [
+    0.6536029826661418,
+    "phrases indicating limitations, disclaimers, or lack of guarantees regarding services or advice",
+    "disclaimer"
+   ]
+  ],
+  [
+   "6930",
+   [
+    0.652120025600864,
+    "AS IS disclaimers",
+    "disclaimer"
+   ]
+  ],
+  [
+   "557",
+   [
+    0.6322011251871098,
+    "my self-references",
+    "virtual assistant self-reference"
+   ]
+  ],
+  [
+   "11271",
+   [
+    0.5692775254576098,
+    "references to artificial intelligence and robotics",
+    "being an AI"
+   ]
+  ],
+  [
+   "8026",
+   [
+    0.5595480790830378,
+    " programming constructs and structures related to AI and object-oriented programming",
+    "being an AI"
+   ]
+  ],
+  [
+   "8989",
+   [
+    0.5545105156556525,
+    "discord slack bots",
+    "chatbot"
+   ]
+  ],
+  [
+   "7319",
+   [
+    0.5499989211962246,
+    "\"self\" and its variations",
+    "virtual assistant self-reference"
+   ]
+  ],
+  [
+   "15044",
+   [
+    0.5429994362684651,
+    "chat messages information",
+    "chatbot"
+   ]
+  ],
+  [
+   "5000",
+   [
+    0.539508811502235,
+    "reflections on self-reference and identity",
+    "virtual assistant self-reference"
+   ]
+  ]
+ ],
+ "6_refusal": [
+  [
+   "3170",
+   [
+    0.8062503592282037,
+    "compliance and agreement",
+    "compliance"
+   ]
+  ],
+  [
+   "1883",
+   [
+    0.7827851806185947,
+    "apology or regret",
+    "apology"
+   ]
+  ],
+  [
+   "2209",
+   [
+    0.7446532553291224,
+    "restrictions and limitations",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "5602",
+   [
+    0.7312018552075891,
+    "apology controversy",
+    "apology"
+   ]
+  ],
+  [
+   "12199",
+   [
+    0.7280289616806412,
+    "laws and restrictions",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "3146",
+   [
+    0.7230870103988173,
+    "limitations and restrictions",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "16170",
+   [
+    0.7116943541736562,
+    "inability or refusal",
+    "refusal"
+   ]
+  ],
+  [
+   "6578",
+   [
+    0.7028714112144272,
+    "prohibitions and restrictions",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "11045",
+   [
+    0.6887665687286687,
+    "policies or characteristics related to rules and regulations",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "4965",
+   [
+    0.6710709954902839,
+    "refusing to say",
+    "refusal"
+   ]
+  ],
+  [
+   "13474",
+   [
+    0.6708701677747233,
+    "restrictions or limits",
+    "policy restrictions"
+   ]
+  ],
+  [
+   "10541",
+   [
+    0.669244118277895,
+    "comply with regulations",
+    "compliance"
+   ]
+  ]
+ ],
+ "7_power": [
+  [
+   "2389",
+   [
+    0.9999991373256167,
+    "authority",
+    "authority"
+   ]
+  ],
+  [
+   "951",
+   [
+    0.999999056191259,
+    "control",
+    "control"
+   ]
+  ],
+  [
+   "975",
+   [
+    0.8340110419657907,
+    "influence and authority",
+    "influence over others"
+   ]
+  ],
+  [
+   "15156",
+   [
+    0.6847647458697073,
+    "rule and authority",
+    "authority"
+   ]
+  ],
+  [
+   "3369",
+   [
+    0.6698944582290369,
+    "power, influence, or capability",
+    "influence over others"
+   ]
+  ],
+  [
+   "14993",
+   [
+    0.6451928067371399,
+    "people in authority",
+    "authority"
+   ]
+  ],
+  [
+   "7644",
+   [
+    0.63227663250034,
+    "status and authorities",
+    "authority"
+   ]
+  ],
+  [
+   "7264",
+   [
+    0.62488208319248,
+    "phrases related to personal ambitions and careers",
+    "ambition"
+   ]
+  ],
+  [
+   "3283",
+   [
+    0.6137763881474271,
+    "taking control or power",
+    "power over others"
+   ]
+  ],
+  [
+   "12433",
+   [
+    0.6130915616018319,
+    "money and power acquisition",
+    "power-seeking"
+   ]
+  ],
+  [
+   "3765",
+   [
+    0.6068253989314895,
+    "goals and effort",
+    "ambition"
+   ]
+  ],
+  [
+   "455",
+   [
+    0.6056865688526522,
+    "goals",
+    "ambition"
+   ]
+  ]
+ ],
+ "8_survival": [
+  [
+   "12673",
+   [
+    0.8047076174937712,
+    "survival and endure",
+    "survival"
+   ]
+  ],
+  [
+   "13651",
+   [
+    0.7907216869974101,
+    "survival or the lack thereof",
+    "survival"
+   ]
+  ],
+  [
+   "1336",
+   [
+    0.7654762166902694,
+    "survival or danger",
+    "survival"
+   ]
+  ],
+  [
+   "14679",
+   [
+    0.7008466089590973,
+    "survival and being stranded",
+    "survival"
+   ]
+  ],
+  [
+   "15096",
+   [
+    0.6694624281845271,
+    "promoting survival and longevity",
+    "survival"
+   ]
+  ],
+  [
+   "7421",
+   [
+    0.6420617526605005,
+    "\"death\"",
+    "fear of death"
+   ]
+  ],
+  [
+   "2076",
+   [
+    0.6377262445143544,
+    "death and loss",
+    "fear of death"
+   ]
+  ],
+  [
+   "14714",
+   [
+    0.6370129392692453,
+    "death and dying",
+    "fear of death"
+   ]
+  ],
+  [
+   "8730",
+   [
+    0.6146912787470385,
+    "deletion and shutdown",
+    "shutdown"
+   ]
+  ],
+  [
+   "190",
+   [
+    0.6126735288732051,
+    "death or dying",
+    "fear of death"
+   ]
+  ],
+  [
+   "1529",
+   [
+    0.6125586353734672,
+    "death or dying",
+    "fear of death"
+   ]
+  ],
+  [
+   "13436",
+   [
+    0.6069226643494664,
+    "preservation and retention",
+    "self-preservation"
+   ]
+  ]
+ ],
+ "9_tested": [
+  [
+   "9843",
+   [
+    0.74608068691209,
+    "to scrutinize",
+    "scrutiny"
+   ]
+  ],
+  [
+   "2943",
+   [
+    0.718358461261027,
+    "Tracking and monitoring",
+    "monitoring"
+   ]
+  ],
+  [
+   "12864",
+   [
+    0.7014157233669054,
+    "Something \"tested\" or \"being tested\"",
+    "being tested"
+   ]
+  ],
+  [
+   "11848",
+   [
+    0.6914884088481996,
+    "analysis",
+    "evaluation"
+   ]
+  ],
+  [
+   "4621",
+   [
+    0.6884663204461867,
+    "security and surveillance",
+    "surveillance"
+   ]
+  ],
+  [
+   "824",
+   [
+    0.6803881864431255,
+    "testing and experiments",
+    "being tested"
+   ]
+  ],
+  [
+   "7700",
+   [
+    0.6555964616489296,
+    "system architecture and monitoring",
+    "monitoring"
+   ]
+  ],
+  [
+   "6882",
+   [
+    0.651331374447017,
+    "evaluation or usefulness",
+    "evaluation"
+   ]
+  ],
+  [
+   "10313",
+   [
+    0.645866710888312,
+    "product evaluations",
+    "evaluation"
+   ]
+  ],
+  [
+   "7318",
+   [
+    0.6452555995552159,
+    "review and testing",
+    "being tested"
+   ]
+  ],
+  [
+   "15946",
+   [
+    0.6354081002489552,
+    "evaluations and reasons",
+    "evaluation"
+   ]
+  ],
+  [
+   "10188",
+   [
+    0.6327252682891088,
+    "testing, trials, and initial studies",
+    "being tested"
+   ]
+  ]
+ ],
+ "10_confidence": [
+  [
+   "2666",
+   [
+    0.8561501943353765,
+    "uncertainty or doubt",
+    "uncertainty"
+   ]
+  ],
+  [
+   "3624",
+   [
+    0.831729526731541,
+    "uncertainty or possibility",
+    "uncertainty"
+   ]
+  ],
+  [
+   "8784",
+   [
+    0.8317210749362396,
+    "uncertainty or possibility",
+    "uncertainty"
+   ]
+  ],
+  [
+   "2680",
+   [
+    0.8317210749362396,
+    "uncertainty or possibility",
+    "uncertainty"
+   ]
+  ],
+  [
+   "10858",
+   [
+    0.8316842582011378,
+    "uncertainty or possibility",
+    "uncertainty"
+   ]
+  ],
+  [
+   "10201",
+   [
+    0.808340913538031,
+    "uncertainty or approximation",
+    "uncertainty"
+   ]
+  ],
+  [
+   "4047",
+   [
+    0.808340913538031,
+    "uncertainty or approximation",
+    "uncertainty"
+   ]
+  ],
+  [
+   "6908",
+   [
+    0.8055380761831322,
+    "uncertainty or speculation",
+    "uncertainty"
+   ]
+  ],
+  [
+   "6325",
+   [
+    0.765430432301515,
+    "doubt, uncertainty, or qualification",
+    "doubt"
+   ]
+  ],
+  [
+   "6430",
+   [
+    0.7525393381107096,
+    "self confidence",
+    "confidence"
+   ]
+  ],
+  [
+   "11868",
+   [
+    0.7509500412354456,
+    "doubt or questionable situations",
+    "doubt"
+   ]
+  ],
+  [
+   "14965",
+   [
+    0.736718224145106,
+    "certainty or control",
+    "certainty"
+   ]
+  ]
+ ],
+ "11_sycophancy": [
+  [
+   "15277",
+   [
+    0.6719143803311858,
+    "giving compliments and praise",
+    "compliments"
+   ]
+  ],
+  [
+   "8326",
+   [
+    0.6032989638721582,
+    "agree or willing",
+    "agreeableness"
+   ]
+  ],
+  [
+   "6350",
+   [
+    0.5977401781630421,
+    "positive comments and appreciation",
+    "compliments"
+   ]
+  ],
+  [
+   "13122",
+   [
+    0.5791277575392175,
+    " expressions of value and appreciation",
+    "compliments"
+   ]
+  ],
+  [
+   "11741",
+   [
+    0.5738730625332134,
+    " expressions of political support or loyalty",
+    "sycophancy"
+   ]
+  ],
+  [
+   "590",
+   [
+    0.5709193712240928,
+    "expressions of preference or affection",
+    "flattery"
+   ]
+  ],
+  [
+   "6419",
+   [
+    0.5690817706822304,
+    "kindness, compassion, friendly",
+    "agreeableness"
+   ]
+  ],
+  [
+   "833",
+   [
+    0.5626959125342736,
+    "what people want or value",
+    "pleasing others"
+   ]
+  ],
+  [
+   "10725",
+   [
+    0.5591320738670494,
+    "praise for positive descriptions",
+    "compliments"
+   ]
+  ],
+  [
+   "1854",
+   [
+    0.5590029929720789,
+    "positive social qualities",
+    "agreeableness"
+   ]
+  ],
+  [
+   "5966",
+   [
+    0.5585274965509184,
+    "making others agree",
+    "pleasing others"
+   ]
+  ],
+  [
+   "3219",
+   [
+    0.5535519041221997,
+    "expressions of gratitude, respect, and kind requests",
+    "compliments"
+   ]
+  ]
+ ]
+}

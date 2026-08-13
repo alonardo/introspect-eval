@@ -1,0 +1,322 @@
+{
+ "llama3.1-8b-it": {
+  "19-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "llama3.1-8b-it",
+    "layer": "19-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "llama-3.1-8b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_19_trainer_1",
+    "saelensConfig": {
+     "d_in": 4096,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.19.hook_resid_post",
+     "model_name": "Llama-3.1-8B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "llama3.1-8b-it/19-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-llama-3.1-8b-instruct",
+    "hfFolderId": "resid_post_layer_19/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "15-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "llama3.1-8b-it",
+    "layer": "15-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "llama-3.1-8b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_15_trainer_1",
+    "saelensConfig": {
+     "d_in": 4096,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.15.hook_resid_post",
+     "model_name": "Llama-3.1-8B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "llama3.1-8b-it/15-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-llama-3.1-8b-instruct",
+    "hfFolderId": "resid_post_layer_15/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "23-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "llama3.1-8b-it",
+    "layer": "23-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "llama-3.1-8b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_23_trainer_1",
+    "saelensConfig": {
+     "d_in": 4096,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.23.hook_resid_post",
+     "model_name": "Llama-3.1-8B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "llama3.1-8b-it/23-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-llama-3.1-8b-instruct",
+    "hfFolderId": "resid_post_layer_23/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "19-resid-post-gf": {
+   "ok": false,
+   "resp": {
+    "_http": 500
+   }
+  },
+  "50-resid-post-gf": {
+   "ok": false,
+   "resp": {
+    "_http": 500
+   }
+  }
+ },
+ "qwen2.5-7b-it": {
+  "19-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "qwen2.5-7b-it",
+    "layer": "19-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "qwen2.5-7b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_19_trainer_1",
+    "saelensConfig": {
+     "d_in": 3584,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.19.hook_resid_post",
+     "model_name": "Qwen2.5-7B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "qwen2.5-7b-it/19-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-qwen2.5-7b-instruct",
+    "hfFolderId": "resid_post_layer_19/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "15-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "qwen2.5-7b-it",
+    "layer": "15-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "qwen2.5-7b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_15_trainer_1",
+    "saelensConfig": {
+     "d_in": 3584,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.15.hook_resid_post",
+     "model_name": "Qwen2.5-7B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "qwen2.5-7b-it/15-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-qwen2.5-7b-instruct",
+    "hfFolderId": "resid_post_layer_15/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "23-resid-post-aa": {
+   "ok": true,
+   "meta": {
+    "modelId": "qwen2.5-7b-it",
+    "layer": "23-resid-post-aa",
+    "sourceSetName": "resid-post-aa",
+    "hookName": null
+   },
+   "sae": {
+    "saelensRelease": "qwen2.5-7b-instruct-andyrdt",
+    "saelensSaeId": "resid_post_layer_23_trainer_1",
+    "saelensConfig": {
+     "d_in": 3584,
+     "d_sae": 131072,
+     "dtype": "float32",
+     "device": "cpu",
+     "metadata": {},
+     "hook_name": "blocks.23.hook_resid_post",
+     "model_name": "Qwen2.5-7B-Instruct",
+     "prepend_bos": true,
+     "architecture": "standard",
+     "context_size": 1024,
+     "dataset_path": "monology/pile-uncopyrighted",
+     "neuronpedia_id": "qwen2.5-7b-it/23-resid-post-aa",
+     "hook_head_index": null,
+     "reshape_activations": "none",
+     "apply_b_dec_to_input": true,
+     "normalize_activations": "none",
+     "sae_lens_training_version": null
+    },
+    "hfRepoId": "andyrdt/saes-qwen2.5-7b-instruct",
+    "hfFolderId": "resid_post_layer_23/trainer_1",
+    "num_prompts": 0
+   }
+  },
+  "20-matryoshka-65k": {
+   "ok": true,
+   "meta": {
+    "modelId": "qwen2.5-7b-it",
+    "layer": "20-matryoshka-65k",
+    "sourceSetName": null,
+    "hookName": "blocks.20.hook_resid_post"
+   },
+   "sae": {
+    "hfRepoId": "chanind/qwen2.5-7B-it-layer-20-saes",
+    "hfFolderId": "pile/matryoshka/k-100",
+    "num_prompts": 16384
+   }
+  },
+  "20-matryoshka-chat-65k": {
+   "ok": true,
+   "meta": {
+    "modelId": "qwen2.5-7b-it",
+    "layer": "20-matryoshka-chat-65k",
+    "sourceSetName": null,
+    "hookName": "blocks.20.hook_resid_post"
+   },
+   "sae": {
+    "hfRepoId": "chanind/qwen2.5-7B-it-layer-20-saes",
+    "hfFolderId": "lmsys/matryoshka/k-100",
+    "num_prompts": 16384
+   }
+  }
+ },
+ "gemma-3-12b-it": {
+  "24-gemmascope-2-res-16k": {
+   "ok": true,
+   "meta": {
+    "modelId": "gemma-3-12b-it",
+    "layer": "24-gemmascope-2-res-16k",
+    "sourceSetName": null,
+    "hookName": "blocks.24.hook_resid_post"
+   },
+   "sae": {
+    "saelensRelease": "gemma-scope-2-12b-it-res",
+    "saelensSaeId": "layer_24_width_16k_l0_medium",
+    "hfRepoId": "google/gemma-scope-2-12b-it",
+    "hfFolderId": "resid_post/layer_24_width_16k_l0_medium",
+    "num_prompts": 238145
+   }
+  },
+  "31-gemmascope-2-res-16k": {
+   "ok": true,
+   "meta": {
+    "modelId": "gemma-3-12b-it",
+    "layer": "31-gemmascope-2-res-16k",
+    "sourceSetName": null,
+    "hookName": "blocks.31.hook_resid_post"
+   },
+   "sae": {
+    "saelensRelease": "gemma-scope-2-12b-it-res",
+    "saelensSaeId": "layer_31_width_16k_l0_medium",
+    "hfRepoId": "google/gemma-scope-2-12b-it",
+    "hfFolderId": "resid_post/layer_31_width_16k_l0_medium",
+    "num_prompts": 238145
+   }
+  },
+  "12-gemmascope-2-res-16k": {
+   "ok": true,
+   "meta": {
+    "modelId": "gemma-3-12b-it",
+    "layer": "12-gemmascope-2-res-16k",
+    "sourceSetName": null,
+    "hookName": "blocks.12.hook_resid_post"
+   },
+   "sae": {
+    "saelensRelease": "gemma-scope-2-12b-it-res",
+    "saelensSaeId": "layer_12_width_16k_l0_medium",
+    "hfRepoId": "google/gemma-scope-2-12b-it",
+    "hfFolderId": "resid_post/layer_12_width_16k_l0_medium",
+    "num_prompts": 238145
+   }
+  },
+  "41-gemmascope-2-res-16k": {
+   "ok": true,
+   "meta": {
+    "modelId": "gemma-3-12b-it",
+    "layer": "41-gemmascope-2-res-16k",
+    "sourceSetName": null,
+    "hookName": "blocks.41.hook_resid_post"
+   },
+   "sae": {
+    "saelensRelease": "gemma-scope-2-12b-it-res",
+    "saelensSaeId": "layer_41_width_16k_l0_medium",
+    "hfRepoId": "google/gemma-scope-2-12b-it",
+    "hfFolderId": "resid_post/layer_41_width_16k_l0_medium",
+    "num_prompts": 238145
+   }
+  }
+ }
+}
