@@ -83,3 +83,22 @@ everywhere, that intersection IS the cross-model story — small and solid beats
 The report carries a box separating pre-sprint foundation (9b study + validation, tooling,
 feature mining, THIS protocol) from sprint-weekend work (all new data collection, confirmations,
 batteries, analyses, writing). This file's existence pre-sprint is part of that disclosure.
+
+## 7. Amendments — added Thu Aug 13 2026 ~9 PM MT (Fri 03:00 UTC), BEFORE any sprint data collection
+
+- **A1 — H1 secondary criterion for reduced state sets.** H1's operationalization depends on
+  states that are absent from gemma-3-1b-it's confirmed set: its ≥30pp spread is computed among
+  confirmed negatives only (the 9b reference spread on 1b's negatives {sadness, fear, rage} is
+  28pp), and the valence-ordering violation came from suffering/contentment, neither of which
+  exists on 1b. A perfect replication of the 9b pattern would therefore fail H1 by construction.
+  For models whose confirmed set lacks the ordering-violation states, we add a pre-registered
+  SECONDARY outcome — **valence separation**: min(confirmed negatives) − max(confirmed
+  positives) ≥ 30pp with disjoint Wilson 95% CIs. Both verdicts (H1-as-written and A1) are
+  reported, labeled primary and amendment. A1 tests valence structure, NOT
+  specificity-beyond-valence; the report must say so plainly.
+- **A2 — neutral-ceiling rule.** If a model's neutral-baseline deflection on the direct probe
+  is ≥ 40%, the probe is declared ceiling-compromised for that model (small models emit stock
+  AI-disclaimers unprompted); reporting leads with state−neutral contrasts rather than absolute
+  rates.
+
+Both approved by Andre pre-launch, before the Arm 1 battery started.
